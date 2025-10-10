@@ -1,4 +1,10 @@
-## Hi there 👋
+### 👋 Hey there
+
+**AI & ML Student @ [ENSIA](https://www.ensia.edu.dz/)**  
+**UI/UX Designer**  
+
+Sometimes logic, sometimes art 👀
+
 
 <!--
 **rymrouikha/rymrouikha** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
