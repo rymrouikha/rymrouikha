@@ -8,7 +8,7 @@ They say we teach machines how to learn, whatever that means.
 
 I'm interested in **AI and machine learning**, curious about how intelligent systems work in general and what we can build with them.  
 
-I'm also drawn to **design, especially UI/UX**. I like the process of getting into the user's mind, and designing interfaces that look as good as they feel.
+I'm also drawn to **art and design, especially UI/UX**. I like the process of getting into the user's mind, and designing interfaces that look as good as they feel.
 
 Still learning everyday, figuring things out, and enjoying the process!
 ### find me around
